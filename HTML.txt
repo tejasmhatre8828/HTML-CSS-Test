@@ -1,0 +1,116 @@
+1. What is the difference between <section>, <article>, and <div> tags? 
+
+<section>:
+
+<article>: This tag used to write some small information data.
+
+<div>: this tag create a space like a container.
+
+........................
+
+
+
+
+2. Why do we use the <meta charset="UTF-8"> tag? 
+
+
+.........................
+
+
+
+
+3. What is the difference between inline elements and block-level elements? Give 2 
+examples of each. 
+ANS:
+
+Inline elements: The elements which are used full width of page.
+
+
+block-level elements: The block-level elements are only used actual requred width.
+
+..........................
+
+
+
+
+4. What is the difference between <ol>, <ul>, and <dl> lists in HTML? 
+<ol>: This is a tag which is used to create Order lists.
+With used of this tag we can create an a lists eg:
+1)... 2)... 3) 
+i)... ii)... iii) 
+I)... II)... III)
+a)... b)... c) 
+A)... B)... C)
+
+<ul>: This is a tag which is used to create Un-Order lists.
+
+
+<dl>: This is a tag which is used to describe Data Line.
+
+.......................
+
+
+
+
+
+5. What is the difference between the <head> and <body> sections of an HTML 
+document? 
+
+<head>: This is a <head> tag, wich is used to write Headings or Titles in the HTML.
+Also we can write internal CSS style codes in head tag using <style> tag.
+
+<body>: This tag is used to write a main structure of our web page.
+
+..............................
+
+
+
+6. What is the difference between <input type="radio"> and <input 
+type="checkbox">? 
+
+<input type="radio">: this is used for select a single value or option from multiple values.
+
+
+<input type="checkbox">: Using checkbox we can create a multi-select values or options for user.
+
+................................
+
+
+
+
+7. What is the purpose of the <label> tag in forms? 
+
+<label>: This tag is used in <form> tag. <lable> tag is used for describe headings for inputs.
+
+........................
+
+
+
+
+8. Explain the difference between absolute URLs and relative URLs in HTML links. 
+
+absolute URLs:
+
+relative URLs:
+
+...............................
+
+
+
+
+9. What is the difference between <iframe> and <embed>?
+
+<iframe>:This tag is used to access videos from other web sites .
+
+<embed>:This tagb is used to 
+
+.........................................
+
+
+
+
+10. Why do we use the <alt> attribute in <img> tags? 
+
+sometime slow internet can not access or load our image & then if we already added <alt> 
+attribute in <img> tags then it will show that perticular name of image instead of crash image.
+Then user can easily understand what kind of image here.

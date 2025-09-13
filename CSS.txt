@@ -1,0 +1,104 @@
+11. What is the difference between relative units (em/rem) and absolute units (px, pt) in 
+CSS? 
+
+
+
+12. What is the difference between inline CSS, internal CSS, and external CSS? Which is 
+better for large projects? 
+
+Inline CSS: In <body> tag, we are apply styles for any tag; then it is inline CSS.
+
+internal CSS:It means, we write CSS into <head> tag using <style> tag then we apply 
+it with using id or classes in <body> tag.
+
+external CSS: we can write CSS in the different file & then link it with HTML file. 
+This is the modern way to write prettier codes.
+
+.......................
+
+
+
+
+13. What is the difference between absolute, relative, and fixed positioning in CSS? 
+
+absolute:
+
+relative:
+
+fixed:
+
+.............................
+
+
+
+
+14. What is the difference between display: none; and visibility: hidden;? 
+
+display: none; - This is used for remove content & also remove space of that content.
+
+visibility: hidden; - This property hide that perticular content but replace with same space.
+
+........................
+
+
+
+15. What is the difference between inline-block and block elements in CSS?
+
+inline-block: It does not force line break before or after it, and it can continue on the same line.
+
+
+block:  It lways starts on a new line & takes the full available 
+width of its parent div or container.
+
+...................
+
+
+
+
+16. What is the difference between z-index values? When does z-index not work? 
+
+positive values: It can display like heavy content.
+
+negative values: 
+
+zero 0:
+
+
+
+
+..............................
+
+
+
+
+17. What is the difference between position: sticky; and position: fixed;? 
+
+position: sticky; - applied tag will stay at its position but if we scroll then 
+other content will get hide but it will display on screen like sticky data.
+
+position: fixed; - apllied <div> or any tags data will stay fixed at position.
+
+
+18. What is the difference between flexbox and grid layout systems? 
+
+flexbox:
+
+grid layout systems:
+
+..................................
+
+
+
+19. What is the difference between min-width, max-width, and width in CSS? 
+
+min-width: To improve responsiveness in our projects min-width is used to 
+set minimum width of web page. If we set min-width: 320px; then below 320px 
+display devices can not see the web page in single view.
+
+
+...............................
+
+
+20. What are pseudo-classes in CSS? Give examples like :hover, :first-child.
+
+pseudo-classes: 
